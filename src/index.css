@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #6C3CE1;
+    --accent: #06D6A0;
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #F8F9FC;
+    --text-primary: #1A1A2E;
+    --text-secondary: #7A7A9A;
+    --border: #E8E8F0;
+    --danger: #EF476F;
+
+    /* Highlight: green-yellow mix (chartreuse) — clearly visible
+       on the white background, with dark text for readability */
+    --highlight-bg: #B2F455;
+    --highlight-text: #1A1A2E;
+    --highlight-ring: #7BC74D;
+  }
+
+  html.dark {
+    --primary: #8B5CF6;
+    --accent: #34EABD;
+    --bg-primary: #1A1A2E;
+    --bg-secondary: #16213E;
+    --text-primary: #F0F0F8;
+    --text-secondary: #9A9ABE;
+    --border: #2D2D44;
+    --danger: #FF6B8A;
+
+    /* Dark mode: slightly deeper green-yellow that stands out
+       on the dark bg. Text stays light white for maximum contrast. */
+    --highlight-bg: #4CAF50;
+    --highlight-text: #FFFFFF;
+    --highlight-ring: #66BB6A;
+  }
+
+  body {
+    @apply bg-[var(--bg-primary)] text-[var(--text-primary)] font-sans antialiased;
+  }
+}
